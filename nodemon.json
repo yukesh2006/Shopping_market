@@ -1,0 +1,8 @@
+{
+  "watch": ["server/"],
+  "ignore": [
+    "database/data/*",
+    "client/*",
+    "node_modules/*"
+  ]
+}
